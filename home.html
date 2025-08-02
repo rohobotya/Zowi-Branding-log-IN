@@ -1,0 +1,22 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Welcome to Zowi</title>
+</head>
+<body>
+  <h1>✅ Welcome to Zowi Promotion!</h1>
+  <p>This is the members-only page.</p>
+  <button onclick="logout()">Logout</button>
+
+  <script>
+    if (localStorage.getItem("loggedIn") !== "true") {
+      window.location.href = "index.html";
+    }
+    function logout() {
+      localStorage.removeItem("loggedIn");
+      window.location.href = "index.html";
+    }
+  </script>
+</body>
+</html>
